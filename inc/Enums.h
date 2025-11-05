@@ -1,19 +1,42 @@
 #ifndef ENUMS_H
 #define ENUMS_H
 
-// 玩家在棋盘的位置
+/**
+ * @enum Side
+ * @brief Represents the position of a player on the board.
+ */
 enum class Side { Top, Bottom, Left, Right };
 
-// 卡牌动物类型（5种）
+/**
+ * @enum FaceAnimal
+ * @brief Represents the animal type shown on a card.
+ *
+ * There are 5 possible animal types.
+ */
 enum class FaceAnimal { Crab, Penguin, Octopus, Turtle, Walrus };
 
-// 卡牌背景色（5种）
+/**
+ * @enum FaceBackground
+ * @brief Represents the background color of a card.
+ *
+ * There are 5 possible background colors.
+ */
 enum class FaceBackground { Red, Green, Purple, Blue, Yellow };
 
-// 棋盘行标识（A-E，对应5行）
+/**
+ * @enum Letter
+ * @brief Represents the row identifiers of the board (A–E).
+ *
+ * Corresponds to the 5 rows of the board.
+ */
 enum class Letter { A, B, C, D, E };
 
-// 棋盘列标识（1-5，对应5列）
+/**
+ * @enum Number
+ * @brief Represents the column identifiers of the board (1–5).
+ *
+ * Corresponds to the 5 columns of the board.
+ */
 enum class Number { One, Two, Three, Four, Five };
 
 #endif // ENUMS_H

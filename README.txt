@@ -1,7 +1,10 @@
 
-
-Student Name: HAO SUN	
+Student Name:HAO SUN
 Student Number: 300226096
+
+Student Name: MOR FALL SYLLA  
+Student Number: 300218857
+
 Course Code: CSI2372A
 
 
